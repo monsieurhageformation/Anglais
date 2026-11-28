@@ -1,0 +1,10 @@
+import {mkdir,copyFile,cp,rm} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const dist=path.join(root,'dist');
+await rm(dist,{recursive:true,force:true});
+await mkdir(dist,{recursive:true});
+for(const file of ['index.html','styles.css','content.js','resources.js','engine.js','app.js','.nojekyll'])await copyFile(path.join(root,file),path.join(dist,file));
+await cp(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true});
+console.log('Site statique prêt dans dist/ — aucune dépendance à installer.');
