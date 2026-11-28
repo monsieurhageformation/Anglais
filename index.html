@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d34">
+  <meta name="description" content="L’atelier d’anglais de Jeni : révisions du CAPES 2027, fiches, QCM expliqués, annales et progression personnelle.">
+  <title>The English Atelier · Jeni</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="resources.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <button class="mobile-menu" id="menuToggle" aria-label="Ouvrir la navigation" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="The English Atelier, accueil"><span class="brand-mark" aria-hidden="true">j.</span><span>THE ENGLISH<br><strong>Atelier</strong></span></a>
+    <div class="side-rule"></div><p class="side-label">L’ESPACE DE JENI</p>
+    <nav aria-label="Navigation principale" id="navigation"></nav>
+    <div class="sidebar-bottom"><div class="profile"><span class="avatar">J</span><span><strong>Jeni</strong><small>Un chapitre à la fois.</small></span></div><p class="powered">powered par Raphaël ❤️</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div><span class="eyebrow" id="breadcrumb">MON ATELIER</span><span class="top-date" id="todayDate"></span></div><div class="top-tools"><span class="session-badge">CAPES · 2027</span><button class="icon-button" id="settingsButton" aria-label="Réglages et sauvegardes" title="Réglages et sauvegardes"></button></div></header>
+    <div class="storage-alert" id="storageAlert" role="alert" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <footer class="page-footer"><span>The English Atelier · Pour Jeni</span><a href="#sources">Références officielles · vérifiées le 28 novembre 2026</a><span>powered par Raphaël ❤️</span></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modalTitle"><div class="dialog-top"><h2 id="modalTitle"></h2><button class="icon-button" id="closeModal" aria-label="Fermer">×</button></div><div id="modalBody"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p>Activez JavaScript pour utiliser les entraînements et enregistrer votre progression.</p></noscript>
+</body>
+</html>
