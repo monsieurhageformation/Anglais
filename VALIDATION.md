@@ -10,4 +10,6 @@ Contrôles réalisés le 28 novembre 2026.
 - Les notes et brouillons sont insérés comme texte, sans interprétation HTML.
 - Construction du site statique réussie. Aucun service tiers n’est requis pour le fonctionnement des exercices ou du suivi local.
 
-Le relais d’aperçu navigateur de l’environnement était indisponible. Aucun contrôle visuel par navigateur réel n’est revendiqué pour cette version ; l’affichage sur téléphone et le déploiement GitHub Pages restent à vérifier après publication.
+Le site est publié sur GitHub Pages : https://monsieurhageformation.github.io/Anglais/
+
+La publication et les tests du dépôt ont réussi sur GitHub Actions. Un contrôle dans Chromium du site publié a confirmé le chargement des deux illustrations, l’absence de débordement horizontal au format bureau, le fonctionnement des QCM et des corrections, la reprise après rechargement, la mise à jour de la progression et la sauvegarde du carnet. Les données créées pour ces vérifications ont été effacées à la fin. Les règles de mise en page adaptative sont intégrées ; aucun contrôle sur un téléphone physique n’est revendiqué.
