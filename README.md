@@ -4,7 +4,7 @@ Un site de révision du CAPES anglais, session 2027, créé pour Jeni.
 
 [Ouvrir le site de Jeni](https://monsieurhageformation.github.io/Anglais/)
 
-**powered par Raphaël ❤️**
+**powered by Raphaël for Jeni ❤️**
 
 ## Utilisation
 
